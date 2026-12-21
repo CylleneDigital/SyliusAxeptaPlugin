@@ -13,7 +13,7 @@
     <text x="40" y="118" font-size="38" font-weight="500" fill="#f0fdf7">Axepta BNP Paribas</text>
     <rect x="40" y="132" width="64" height="5" rx="2.5" fill="#34d399"/>
     <text x="40" y="172" font-size="14" fill="#a7c6b8">Card payment on the bank-hosted page</text>
-    <text x="40" y="224" font-size="12" fill="#6d8f80" font-family="ui-monospace, Menlo, Consolas, monospace">MIT · PHP 8.2+ · Sylius 2.1+ · Payum &amp; PaymentRequest</text>
+    <text x="40" y="224" font-size="12" fill="#6d8f80" font-family="ui-monospace, Menlo, Consolas, monospace">MIT · PHP 8.2+ · Sylius 2.2+ · Payum &amp; PaymentRequest</text>
 
     <circle cx="512" cy="140" r="92" fill="none" stroke="#34d399" stroke-opacity="0.08"/>
     <circle cx="512" cy="140" r="70" fill="none" stroke="#34d399" stroke-opacity="0.14"/>

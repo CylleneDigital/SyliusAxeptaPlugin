@@ -6,6 +6,21 @@ plugin.
 A payment plugin is upgraded in production, on a site that takes money: every compatibility break
 must be written here before it is released, together with the exact manoeuvre to carry out.
 
+## From 1.2.x to 1.3
+
+Sylius 2.1 is no longer supported: the plugin now requires Sylius 2.2 or later. Sylius 2.1 no longer
+receives security fixes, and the advisories published on 2026-11-18 affect all of its releases.
+
+Nothing to change in a project running Sylius 2.2 or 2.3.
+
+A project on Sylius 2.1 stays on version 1.2 of the plugin, the last one compatible with it:
+Composer does not offer it 1.3. Fixes only go to the latest minor version of the plugin, so upgrade
+Sylius to 2.2 or later first, then the plugin:
+
+```bash
+composer require "cyllene-digital/sylius-axepta-plugin:^1.3"
+```
+
 ## From 1.1.x to 1.2
 
 Nothing to change in the project, unless it serialises an `HmacSigner` (see below).
