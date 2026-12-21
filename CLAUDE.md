@@ -48,8 +48,8 @@ docker run --rm -v "$PWD":/app -w /app/vendor/sylius/test-application \
 
 `tests/TestApplication/package.json` raises `@symfony/stimulus-bridge` to `^4.0.2`: the test
 application's `preinstall` merges it into its own `package.json`. The 3.x loader requires
-`webpack/lib/dependencies/LoaderDependency`, gone since webpack 5.112, and the Sylius 2.1 front
-build fails on it (`yarn install` runs without a lockfile).
+`webpack/lib/dependencies/LoaderDependency`, gone since webpack 5.112, and the front build
+fails on it (`yarn install` runs without a lockfile).
 
 ### A file added under `config/services/` is not seen by `cache:clear`
 
@@ -115,10 +115,11 @@ record rather than editing an accepted one - the records hold no path nor figure
   `config/services/*.php`, Behat in `behat.dist.php`, steps as `#[Given]` attributes. Routes and twig
   hooks stay in YAML (`config/routes/`, `config/twig_hooks/`)
   ([0033](docs/adr/0033-service-definitions-in-php.md)).
-- **Sylius 2.1 to 2.3 with one code base.** Where Sylius changed a signature, widen the parameter
+- **Sylius 2.2 to 2.3 with one code base.** Where Sylius changed a signature, widen the parameter
   rather than branch on the version - `AxeptaHttpResponseProvider` takes `object $request` because
-  2.1 / 2.2 pass a `RequestConfiguration` and 2.3 a `Request`
-  ([0032](docs/adr/0032-one-code-base-sylius-2-1-to-2-3.md)).
+  2.2 passes a `RequestConfiguration` and 2.3 a `Request`. A Sylius minor is dropped in a minor version
+  of the plugin, once Sylius stops fixing its security flaws
+  ([0035](docs/adr/0035-one-code-base-sylius-2-2-to-2-3.md)).
 - **New configuration keys must tolerate their own absence**: a gateway configuration written by an
   earlier version does not carry them ([0029](docs/adr/0029-configuration-keys-tolerate-absence.md)).
 - The public contract only breaks in a major version, except to close a security leak documented

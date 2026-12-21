@@ -1,6 +1,6 @@
 # 0032. One code base for Sylius 2.1 to 2.3: parameter types are widened rather than branched on
 
-- Status: accepted
+- Status: superseded by [0035](0035-one-code-base-sylius-2-2-to-2-3.md)
 - Date: 2026-10-20
 
 ## Context

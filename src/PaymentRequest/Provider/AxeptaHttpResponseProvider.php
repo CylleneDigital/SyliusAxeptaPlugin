@@ -16,7 +16,7 @@ use Symfony\Component\HttpFoundation\Response;
  * It is the same template as on the Payum path: the customer sees the same page whichever
  * mechanism the shop settled on.
  *
- * The first argument is an `object` on purpose: Sylius 2.1 and 2.2 pass a `RequestConfiguration`,
+ * The first argument is an `object` on purpose: Sylius 2.2 passes a `RequestConfiguration`,
  * Sylius 2.3 a `Request`. Neither is read here, and the wider type satisfies both interfaces.
  *
  * @experimental

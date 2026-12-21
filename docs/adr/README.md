@@ -47,6 +47,7 @@ Consequences, Related) and a line in the table below.
 | 0029 | [Gateway configuration keys tolerate their own absence](0029-configuration-keys-tolerate-absence.md) |
 | 0030 | [Secrets stay out of logs, dumps, traces and serialisation](0030-secrets-out-of-logs-dumps-traces.md) |
 | 0031 | [An explicit public contract, broken only in a major version](0031-explicit-public-contract.md) |
-| 0032 | [One code base for Sylius 2.1 to 2.3: parameter types are widened rather than branched on](0032-one-code-base-sylius-2-1-to-2-3.md) |
+| 0032 | [One code base for Sylius 2.1 to 2.3: parameter types are widened rather than branched on](0032-one-code-base-sylius-2-1-to-2-3.md) - superseded by 0035 |
 | 0033 | [Service definitions are written in PHP](0033-service-definitions-in-php.md) |
 | 0034 | [Every exception the protocol layer throws implements a shared marker and keeps its standard parent](0034-protocol-exceptions-share-a-marker.md) |
+| 0035 | [One code base for Sylius 2.2 to 2.3: a version Sylius no longer secures is dropped](0035-one-code-base-sylius-2-2-to-2-3.md) |

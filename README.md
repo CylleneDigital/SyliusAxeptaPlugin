@@ -7,7 +7,7 @@
 [![Build](https://img.shields.io/github/actions/workflow/status/CylleneDigital/SyliusAxeptaPlugin/build.yaml?branch=main&label=build&logo=github)](https://github.com/CylleneDigital/SyliusAxeptaPlugin/actions/workflows/build.yaml)
 [![Security](https://img.shields.io/github/actions/workflow/status/CylleneDigital/SyliusAxeptaPlugin/security.yaml?branch=main&label=security&logo=github)](https://github.com/CylleneDigital/SyliusAxeptaPlugin/actions/workflows/security.yaml)
 
-Integration of the **Axepta BNP Paribas** payment gateway for **Sylius 2.1+**.
+Integration of the **Axepta BNP Paribas** payment gateway for **Sylius 2.2+**.
 
 > Axepta® is a registered trademark of BNP Paribas. This plugin is an independent integration,
 > neither affiliated with, sponsored by, nor endorsed by BNP Paribas. No BNP Paribas or Axepta logo
@@ -18,7 +18,7 @@ Integration of the **Axepta BNP Paribas** payment gateway for **Sylius 2.1+**.
 | Component | Versions |
 |---|---|
 | PHP | `^8.2` (Sylius 2.3: `^8.3`, Symfony 8: `^8.4`) |
-| Sylius | `2.1`, `2.2`, `2.3` |
+| Sylius | `2.2`, `2.3` |
 | Symfony | `^6.4`, `^7.4`, or `^8.0` with Sylius 2.3 |
 
 ## What this plugin does
@@ -130,15 +130,15 @@ notification, accented description in ISO-8859-1, and twelve-character merchant 
 nominal cycles were replayed on the code as it stands; the remaining cases come from an earlier
 campaign, on a slightly older revision.
 
-**The continuous integration matrix is green** across the twenty-three advertised combinations:
-PHP 8.2 to 8.5, Symfony 6.4, 7.4 and 8, Sylius 2.1, 2.2 and 2.3 - within what each Sylius version
+**The continuous integration matrix is green** across the fifteen advertised combinations:
+PHP 8.2 to 8.5, Symfony 6.4, 7.4 and 8, Sylius 2.2 and 2.3 - within what each Sylius version
 supports - and MySQL 8.4, MariaDB 11.4 and PostgreSQL 17. The
 run against the real platform was carried out on **PHP 8.4 / Sylius 2.2 / Symfony 7.4** - the only
 combination on which a payment was actually taken.
 
-Sylius **2.0 is not supported**: its cart test context did not restore the security token before
-2.1, so the end-to-end scenarios cannot be played there. We would rather not advertise a
-compatibility we have no way of exercising.
+Sylius **2.0 and 2.1 are not supported**: they no longer receive security fixes, and Composer refuses
+to install a version affected by a known vulnerability. Version 1.2 of the plugin is the last one
+compatible with Sylius 2.1.
 
 The scope stops at one-off card payment: refund, cancellation, deferred capture, instalments and
 alternative payment means are not part of it, and all of them would need BNP's server-to-server API,
