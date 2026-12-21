@@ -113,6 +113,14 @@ jobs:
                 if: matrix.sylius == '~2.1.0'
                 run: composer config audit.block-insecure false
 
+            # API Platform 5.1 aliases UriVariablesFromIriInterface to its IRI converter, which the
+            # Behat services of Sylius 2.3 decorate without implementing it: `lint:container` fails.
+            # To remove once Sylius implements the interface.
+            -
+                name: Keep API Platform below 5.1 on Sylius 2.3
+                if: matrix.sylius == '~2.3.0'
+                run: composer require --dev --no-update --no-interaction "api-platform/symfony:^4.3.17 || >=5.0 <5.1"
+
             -
                 name: Build Sylius Test Application
                 uses: SyliusLabs/BuildTestAppAction@c3b108b5f3c299c55f429a8cf0ed88734d4f4979 # v4.3.1
